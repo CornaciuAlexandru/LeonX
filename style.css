@@ -1,6 +1,9 @@
 body{
-    background-image:url();
-    background-size: cover; /* Imaginea acoperă complet */
-    background-repeat: no-repeat; /* Nu repetă imaginea */
-    background-position: center;
+  margin: 0;
+  padding: 0;
+  height: 100vh;
+  background-image:url(Images/Background\ image.jpg);
+  background-size: cover; /* Imaginea acoperă complet */
+  background-repeat: no-repeat; /* Nu repetă imaginea */
+  background-position: center;
 }
