@@ -1,3 +1,6 @@
 body{
-    background-color: blue;
+    background-image:url();
+    background-size: cover; /* Imaginea acoperă complet */
+    background-repeat: no-repeat; /* Nu repetă imaginea */
+    background-position: center;
 }
