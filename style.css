@@ -7,3 +7,64 @@ body{
   background-repeat: no-repeat; /* Nu repetă imaginea */
   background-position: center;
 }
+
+ /* Button Container */
+ .button-wrapper {
+    position: relative; /* Parent container for dropdown */
+    display: inline-block;
+    text-align: center;
+}
+
+/* Main Button */
+.main-button {
+    background-color: light gray;
+    color: black;
+    border: none;
+    padding: 15px 22px;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+}
+
+.main-button:hover {
+    background-color: #0056b3;
+}
+
+/* Dropdown Container (Hidden Buttons) */
+.dropdown {
+    position: absolute;
+    top: 100%; /* Positioned below the main button */
+    left: 50%;
+    transform: translateX(-50%);
+    display: none; /* Hidden by default */
+    background-color: white;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    z-index: 1000;
+}
+
+/* Dropdown Buttons */
+.dropdown button {
+    background: none;
+    border: none;
+    padding: 20px 34px;
+    width: 100%;
+    text-align: left;
+    font-size: 14px;
+    color: #333;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.dropdown button:hover {
+    background-color: #f1f1f1;
+}
+
+/* Show Dropdown Buttons on Hover */
+.button-wrapper:hover .dropdown {
+    display: block; /* Show the dropdown */
+}
+
