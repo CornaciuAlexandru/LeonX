@@ -1,5 +1,25 @@
+:root{
+  --base-color: #ffffff;
+  --header-color: #dcfdff;
+  --text1-color: #81d4fa;
+  --text2-color:#0f2f76;
+
+
+  --svg-color1:#4ed0d6;
+  --svg-color1:#75eef4;
+  --svg-color3:#b0eff2;
+}
+
+.darkmode{
+  --base-color: #09175e;
+  --header-color: #340a83;
+  --text1-color: #c6a7ff;
+  --text2-color: #c6a7ff;
+}
+
+
 body{
-  background-color: #ffffff;
+  background-color: var(--base-color) ;
   margin: 0;
   padding: 0;
   height: 100vh;
@@ -21,7 +41,7 @@ header,footer{
   font-style: italic;
   font-weight: 900;
   font-size: 27.6px;
-  background-color: #dcfdff;
+  background-color: var(--header-color);
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -37,7 +57,7 @@ header,footer{
 
 a{
   text-decoration: none;
-  color: #81d4fa;
+  color: var(--text1-color);
 }
 
 .toogle-switch, .popup-trigger{
@@ -191,7 +211,7 @@ main{
   font-size: 46px;
   margin-top: -240px;
   font-family: "Open Sans", serif;
-  color: #0f2f76;
+  color: var(--text2-color);
   font-weight: 900;
   font-style: italic;
 }
@@ -200,7 +220,7 @@ main{
   display: flex;
   font-size: 20px;
   font-family: "Open Sans", serif;
-  color: #0f2f76;
+  color: var(--text2-color);
   font-weight: 900;
   font-style: italic;
   margin: 0;
