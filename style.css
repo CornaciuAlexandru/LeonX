@@ -34,7 +34,7 @@ header,footer{
 
 .headerbox{
   width: auto;
-  height: 100px;
+  height: 20px;
   margin: 0;
   border-bottom: solid 1px rgba(16, 16, 16, 0.1);
   font-family: 'EB Garamond', serif; 
@@ -131,8 +131,8 @@ border-bottom: none;
 .toggle-switch {
 position: relative;
 right: 20px;
-width: 90px;
-height: 45px;
+width: 80px;
+height: 35px;
 --light: #d8dbe0;
 --dark: #050505;
 --link: rgb(27, 129, 112);
@@ -142,7 +142,7 @@ height: 45px;
 .switch-label {
 position: absolute;
 width: 100%;
-height: 45px;
+height: 35px;
 background-color: var(--dark);
 border-radius: 25px;
 cursor: pointer;
@@ -170,8 +170,8 @@ background-color: var(--light);
 .slider::before {
 content: "";
 position: absolute;
-top: 10px;
-left: 10px;
+top: 5px;
+left: 2px;
 width: 25px;
 height: 25px;
 border-radius: 50%;
@@ -192,6 +192,16 @@ background-color: var(--dark);
 box-shadow: none;
 }
 
+.txt-box1{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  font-family: "Open Sans", serif;
+  font-weight: 900;
+  color: var(--text2-color);
+}
+
 
 main{
   flex: 1 1 auto;
@@ -204,36 +214,125 @@ main{
   box-sizing: border-box;
   margin: 0;
   padding: 0;
+  margin-top: -100px ;
 }
 
-.heading{
+.card-wrapper {
+  max-width: 1150px;
+ margin-right: 45px;
+  padding: 20px 8px;
+  overflow: hidden; /* Keep this */
   display: flex;
-  font-size: 46px;
-  margin-top: -240px;
-  font-family: "Open Sans", serif;
-  color: var(--text2-color);
-  font-weight: 900;
-  font-style: italic;
+  flex-wrap: wrap; /* Change this from nowrap to wrap */
 }
 
-.paragraph{
-  display: flex;
-  font-size: 20px;
-  font-family: "Open Sans", serif;
-  color: var(--text2-color);
-  font-weight: 900;
-  font-style: italic;
+
+
+.card-list .card-item{
+  list-style: none;
   margin: 0;
-  margin-top: -40px;
 }
 
-
-
-.emblem-img img{
-  max-height: 200px;
-  margin-top: -30px;
+.card-list .card-item .card-link{
+  user-select: none;
+  height: 300px;
+  width: 190px;
+  display: block;
+  background-color: #bebfc0;
+  padding: 18px;
+  border-radius: 12px;
+  text-decoration: none;
+  border: 2px solid transparent;
+  box-shadow: 0 10px 10px rgba(0, 0, 0, 0.05);
+  transition: 0.2s ease;
 }
 
+.card-list .card-item .card-link:active{
+  cursor: grabbing;
+}
+
+.card-list .card-item .card-link:hover{
+  border-color: #5372F0;
+}
+
+.card-list .card-link .card-image{
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.card-list .card-link .badge{
+  color: var(--text2-color);
+  padding: 8px 16px;
+  font-size: 0.95rem;
+  font-weight: 500;
+  margin: 16px 0 18px;
+  background: #d3dcff;
+  width: fit-content;
+  border-radius: 50px;
+}
+
+.card-list .card-link .badge.designer{
+  color: #B22485;
+  background: #F7DFF5;
+}
+
+.card-list .card-link .badge.marketer{
+  color: #B25A2B;
+  background: #FFE3D2;
+}
+
+.card-list .card-link .badge.gamer{
+  color: #205C20;
+  background: #D6F8D6;
+}
+
+.card-list .card-link .badge.editor{
+  color: #856404;
+  background: #fff3cd;
+}
+
+.card-list .card-link .card-title{
+  font-size: 1.19rem;
+  color: var(--text2-color);
+  font-weight: 600;
+}
+
+.card-list .card-link .card-button{
+  height: 35px;
+  width: 35px;
+  color: #5372F0;
+  border-radius: 50%;
+  margin: 10px 0 5px;
+  margin-right: 350px;
+  background: none;
+  cursor: pointer;
+  border: 2px solid #5372F0;
+  transform: rotate(-45deg);
+  transition: 0.4s ease;
+}
+
+.card-list .card-link:hover .card-button{
+  color: #fff;
+  background: #5372F0;
+}
+
+.card-wrapper .swiper-pagination-bullet{
+  height: 8px;
+  width: 8px;
+  opacity: 0.5;
+  background: #5372F0;
+}
+
+.card-wrapper .swiper-pagination-bullet-active{
+  opacity: 1;
+}
+
+.card-wrapper .swiper-slide-button{
+  color: #5372F0;
+  margin-top: -35px;
+}
 
 footer{
   margin-bottom: 0;
@@ -258,4 +357,17 @@ footer{
   left: 0;
   width: 100%;
   height: auto;
+}
+
+
+
+@media screen and(max-width: 768px) {
+  .card-wrapper{
+    margin: 0 10px 25px;
+  }
+
+  .card-wrapper .swiper-slide-button{
+    display: none;
+  }
+  
 }
