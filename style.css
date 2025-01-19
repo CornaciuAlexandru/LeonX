@@ -1,26 +1,23 @@
-:root{
+:root {
   --base-color: #ffffff;
   --header-color: #dcfdff;
   --text1-color: #81d4fa;
-  --text2-color:#0f2f76;
+  --text2-color: #0f2f76;
 
-  --background-card:#cbfbfd;
+  --background-card: #cbfbfd;
 
-
-  --svg-color1:#4ed0d6;
-  --svg-color1:#75eef4;
-  --svg-color3:#b0eff2;
 }
 
-.darkmode{
+.darkmode {
   --base-color: #09175e;
   --header-color: #340a83;
   --text1-color: #c6a7ff;
   --text2-color: #c6a7ff;
 
-  --background-card:#340a83;
+  --background-card: #340a83;
 }
 
+/* Other styles remain unchanged */
 
 body{
   background-color: var(--base-color) ;
