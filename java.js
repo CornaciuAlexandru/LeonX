@@ -37,3 +37,19 @@ themeSwitch.addEventListener("click", () => {
   darkmode !== "active" ? enableDarkmode() : disableDarkmode()
 })
 
+
+// Add the dark mode toggle functionality
+const toggleDarkMode = () => {
+  const body = document.body;
+  if (body.classList.contains('dark-mode')) {
+    body.classList.remove('dark-mode');
+    body.classList.add('light-mode');
+  } else {
+    body.classList.remove('light-mode');
+    body.classList.add('dark-mode');
+  }
+};
+
+// Attach the toggle function to the button
+document.getElementById('darkModeToggle').addEventListener('click', toggleDarkMode);
+
