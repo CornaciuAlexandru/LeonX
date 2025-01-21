@@ -125,8 +125,7 @@ body{
     position: absolute;
     width: 60px;
     height: 60px;
-    background-color: transparent;
-    border: 6px solid rgba(102, 27, 27, 0.8);
+    border: 6px solid rgba(59, 106, 224, 0.8);
     z-index: -1;
   }
 
@@ -211,13 +210,14 @@ body{
     }
   }
 
-
+/*
 .bot-wave {
-    position: absolute; /* Poziționează elementul în funcție de pagina principală */
-    bottom: 0; /* Fixează elementul la baza paginii */
-    left: 0; /* Fixează elementul în colțul stânga */
-    width: 100%; /* Asigură că SVG-ul ocupă toată lățimea paginii */
-    height: auto; /* Menține proporțiile SVG-ului */
-    z-index: -1; /* Asigură că SVG-ul se află în spatele altor elemente */
+    position: absolute; 
+    bottom: 0; 
+    left: 0; 
+    width: 100%; 
+    height: auto;
+    z-index: -1; 
   }
+  */
   
