@@ -15,6 +15,7 @@
     
 </head>
 <body>
+  
 
     <header>
         
@@ -45,22 +46,22 @@
 
 <main>
     <div class="upload-box">
-        <form action="/action_page.php">
+        <form action="uploadPHP.php" method="post" enctype="multipart/form-data">
             <label for="fname">Object name:</label><br>
             <input type="text" id="fname" name="fname" value=""><br>
             <label for="files">Select files:</label>
             <label class="file-input-container" for="files">
                 Click to select files
             </label>
-            <input type="file" id="files" name="files" multiple>
+            <input type="file" id="files" name="imageUP">
             <div id="file-name-display" class="file-name"></div>
             <label for="phone">Enter a phone number:</label><br>
             <input type="tel" id="phone" name="phone" placeholder=""><br><br>
             <label for="email">Enter your email:</label><br>
             <input type="email" id="email" name="email"><br><br>
             <label for="description">Object description:</label><br>
-            <textarea id="description" name="description" rows="4" cols="50" placeholder="Enter your description here..."></textarea><br><br>
-            <input type="submit" value="Submit">
+            <textarea id="description" name="description" rows="4" cols="50" placeholder="Max 255 characters"></textarea><br><br>
+            <input type="submit" value="submit" name="submit">
           </form>
 
     </div>

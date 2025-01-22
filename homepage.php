@@ -56,32 +56,41 @@ include("connect.php");
 
      <!-- Pop-up container -->
      <div id="popupMenu" class="popup hidden">
-        <a href="#" class="popup-link">Upload</a>
+        <a href="upload.php" class="popup-link">Upload</a>
         <a href="#" class="popup-link">Delete</a>
        
     </div>
 </header>
 
 <div class="txt-box1">
-    <h2 class="txt-principal">Schimb de obiecte </h2>
-    <p class="txt-secundar">Aici puteti vedea obiectele listate!</p>
+    <h2 class="txt-principal">LeonX online shopping center </h2>
+    <p class="txt-secundar">Navigheaza printre ofertele listate si de ce nu, folosind butonul de upload poti incarca si tu un obiect!</p>
 </div>
 
 
 <main>
+<?php
+      $i = 1;
+      $rows = mysqli_query($conn, "SELECT * FROM uploads ORDER BY IdUP DESC")
+      ?>
     <div class="container swiper">
         <div class="card-wrapper">
+            
             <ul class="card-list swiper-wrapper">
+          <?php foreach ($rows as $row) : ?> 
                 <li class="card-item swiper-slide">
                     <a href="#" class="card-link">
-                        <img src="Images/designer.jpg" alt="Card Image" class="card-image">
-                        <p class="badge designer">Designer</p>
-                        <h2 class="card-title">Lorem ipsum dolor sit explicabo adipisicing elit</h2>
-                        <button class=" card-button material-symbols-rounded">arrow_forward</button>
+                        <img src="Images/<?php echo $row["imageUP"]; ?>" title = "<?php echo $row['imageUP']; ?>"alt="Card Image" class="card-image">
+                        <p class="badge designer"><?php echo $row["nameUP"]; ?></p>
+                        <h2 class="card-title"><?php echo $row["descriptionUP"]; ?></h2>
+                        <p class="badge contact">Telefon:<?php echo $row["contactUP"]; ?></p>
+                        <p class="badge contact"><?php echo $row["emailUP"]; ?></p>
+                       
                     </a>
                 </li>
-
-                <li class="card-item swiper-slide">
+               
+               <!--
+                 <li class="card-item swiper-slide">
                     <a href="#" class="card-link">
                         <img src="Images/developer.jpg" alt="Card Image" class="card-image">
                         <p class="badge developer">Developer</p>
@@ -117,11 +126,15 @@ include("connect.php");
                         <button class=" card-button material-symbols-rounded">arrow_forward</button>
                     </a>
                 </li>
+          -->
+          <?php endforeach; ?>
             </ul>
-
+           
             <div class="swiper-pagination"></div>
+           
             <div class="swiper-slide-button swiper-button-prev"></div>
             <div class="swiper-slide-button swiper-button-next"></div>
+           
         </div>
     </div>
 </main>

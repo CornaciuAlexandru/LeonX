@@ -12,7 +12,8 @@ if(isset($_POST['signUp'])){
      $checkEmail="SELECT * From users where email='$email'";
      $result=$conn->query($checkEmail);
      if($result->num_rows>0){
-        echo "Email Address Already Exists !";
+        header("Location: index.php");
+        echo "<p>Email Address Already Exists !</p>";
      }
      else{
         $insertQuery="INSERT INTO users(firstName,lastName,email,password)
@@ -43,6 +44,7 @@ if(isset($_POST['signIn'])){
     exit();
    }
    else{
+    header("Location: index.php");
     echo "Not Found, Incorrect Email or Password";
    }
 
