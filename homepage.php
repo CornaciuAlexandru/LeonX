@@ -45,7 +45,6 @@ include("connect.php");
         <a href="#">ABOUT</a>
         <!-- Button that triggers the pop-up -->
         <button id="popupButton" class="popup-trigger">Profile</button>
-        <a href="upload.php">Upload</a>
         <a href="logout.php">Logout</a>
         <div class="toggle-switch">
             <label class="switch-label">
