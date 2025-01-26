@@ -96,38 +96,37 @@
   
   /* Button styling */
   .popup-trigger {
-  all: unset;
-  border: none;
-  color: var(--text1-color);
-  padding: 10px 20px;
-  font-size: 27.6px;
-  cursor: pointer;
-  border-radius: 50px;
-  transition: background-color 0.3s ease;
-  }
-  
-  .popup-trigger:hover {
-  background-color: white;
-  }
-  
-  /* Pop-up styling */
-  .popup {
-  margin-right: 60px;
-  width: 160px;
-  background-color: var(--header-color);
-  border: 2px solid #90c1d6;
-  border-radius: 10px;
-  padding: 10px;
-  display: flex;
-  flex-direction: column;
-  position: absolute;
-  top: 60px;
-  right: 370px;
-  gap: 10px;
-  box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
-  z-index: 1000;
-  }
-  
+    all: unset;
+    border: none;
+    color: var(--text1-color);
+    padding: 10px 20px;
+    font-size: 27.6px;
+    cursor: pointer;
+    border-radius: 50px;
+    transition: background-color 0.3s ease;
+    }
+    
+    .popup-trigger:hover {
+      background-color: var(--base-color);
+      }
+      
+      /* Pop-up styling */
+      .popup {
+      margin-right: 285px;
+      width: 160px;
+      background-color: var(--header-color);
+      border: 2px solid var(--base-color);
+      border-radius: 10px;
+      padding: 10px;
+      display: flex;
+      flex-direction: column;
+      position: absolute;
+      top: 60px;
+      right: 220px;
+      gap: 10px;
+      box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+      z-index: 1000;
+      }
   /* Hidden by default */
   .hidden {
     display: none;
@@ -135,22 +134,22 @@
   
   /* Links inside the pop-up */
   .popup-link {
-  font-size: 16.9px;
-  text-decoration: none;
-  font-weight: bold;
-  color: var(--text1-color);
-  padding: 0.5rem 1rem;
-  border-radius: 5px;
-  text-align: center;
-  transition: background-color 0.3s ease;
-  border-bottom: 1px solid #ddd;
-  }
-  
-  .popup-link:hover {
-  background-color: #90c1d6;
-  color: white;
-  border-bottom: none;
-  }
+    font-size: 16.9px;
+    text-decoration: none;
+    font-weight: bold;
+    color: var(--text1-color);
+    padding: 0.5rem 1rem;
+    border-radius: 5px;
+    text-align: center;
+    transition: background-color 0.3s ease;
+    border-bottom: 1px solid #ddd;
+    }
+    
+    .popup-link:hover {
+    background-color: var(--text2-color);
+    color: white;
+    border-bottom: none;
+    }
   
   
   .toggle-switch {
@@ -361,7 +360,7 @@ input[type="email"]{
     position: absolute;
     width: 60px;
     height: 60px;
-    border: 6px solid rgba(59, 106, 224, 0.8);
+    border: 6px solid var(--text1-color);
     z-index: -1;
   }
 

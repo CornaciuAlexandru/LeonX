@@ -19,7 +19,7 @@
   
 
     <header>
-        
+  
         <div class="headerbox">
             <a href="homepage.php">
         <img class="logo-img" src="Images/leonxlogo.png" alt="">
@@ -40,7 +40,7 @@
      <!-- Pop-up container -->
      <div id="popupMenu" class="popup hidden">
         <a href="homepage.php" class="popup-link">Homepage</a>
-        <a href="#" class="popup-link">Delete</a>
+        <a href="delete.php" class="popup-link">Delete</a>
        
     </div>
 </header>

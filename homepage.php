@@ -58,7 +58,7 @@ include("connect.php");
      <!-- Pop-up container -->
      <div id="popupMenu" class="popup hidden">
         <a href="upload.php" class="popup-link">Upload</a>
-        <a href="#" class="popup-link">Delete</a>
+        <a href="delete.php" class="popup-link">Delete</a>
        
     </div>
 </header>
