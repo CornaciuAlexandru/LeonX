@@ -93,6 +93,20 @@
     margin: 0.5rem 0;
   }
   
+  .abt{
+    all: unset;
+    border: none;
+    color: var(--text1-color);
+    padding: 10px 20px;
+    font-size: 27.6px;
+    cursor: pointer;
+    border-radius: 50px;
+    transition: background-color 0.3s ease;
+  }
+
+  .abt:hover{
+    background-color: var(--base-color);
+  }
   
   /* Button styling */
   .popup-trigger {

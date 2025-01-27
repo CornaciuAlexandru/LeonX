@@ -35,3 +35,4 @@ const swiper = new Swiper('.card-wrapper', {
   });
   console.log('Swiper initialized:', swiper);
 });
+

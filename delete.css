@@ -92,6 +92,21 @@
   .heading h6, .paragrapph p{
     margin: 0.5rem 0;
   }
+
+  .abt{
+    all: unset;
+    border: none;
+    color: var(--text1-color);
+    padding: 10px 20px;
+    font-size: 27.6px;
+    cursor: pointer;
+    border-radius: 50px;
+    transition: background-color 0.3s ease;
+  }
+
+  .abt:hover{
+    background-color: var(--base-color);
+  }
   
   
   /* Button styling */
@@ -230,15 +245,13 @@
   .del-box {
     position: relative;
     height: 100px;
-    background: var(--upload-box1);
-    background: -webkit-radial-gradient(circle, var(--upload-box1) 0%, var(--upload-box2) 50%, var(--upload-box3) 100%);
-    background: radial-gradient(circle, var(--upload-box1) 0%, var(--upload-box2) 50%, var(--upload-box3) 100%);
-    display: flex;
-    align-items: center;
+    background: var(--upload-box3);
+   display: flex;
+    align-items: center;  
     justify-content: center;
     padding-top: 0%;
-    margin-top: 30px;
-    margin-left: 40%;
+    margin-top: 100px;
+    margin-left: 41%;
     width: 300px;
     border-radius: 20px;
     transform: translateY(40px);
@@ -253,7 +266,7 @@
     font-weight: 700;
     font-style: italic;
     color: var(--text2-color); /* High contrast color for visibility */
-    top: 105px; /* Adjust based on where you want the text */
+    top: 175px; /* Adjust based on where you want the text */
     left: 50%;
     transform: translateX(-50%);
     pointer-events: none; /* Optional: prevent interaction with the text */
@@ -265,7 +278,7 @@
     background: var(--upload-box1);
     background: -webkit-radial-gradient(circle, var(--upload-box1) 0%, var(--upload-box2) 50%, var(--upload-box3) 100%);
     background: radial-gradient(circle, var(--upload-box1) 0%, var(--upload-box2) 50%, var(--upload-box3) 100%);
-    border-radius: 10px;
+    border-radius:50px;
     position: absolute;
     top: 50%;
     left: 50%;

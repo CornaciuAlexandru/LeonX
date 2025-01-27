@@ -60,18 +60,15 @@ if(isset($_POST['deletebutton']))
   
   
            
-            /*
+            
+            $email = $_SESSION['email'];
             $password1=$_SESSION['password'];
             $email2=$_POST['email2'];
             $password2=$_POST['password2'];
-            header("Location: deletecode.php");
-            echo $email;
-            echo $password1;
-            echo $email2;
-            echo $password2;
+            
             if($email == $email2 ){
 
-*/
+
                 $name = $_POST['fname'];
                 $query = "DELETE FROM uploads WHERE nameUP='$name' ";
             $query_run = mysqli_query($conn, $query);
@@ -86,10 +83,10 @@ if(isset($_POST['deletebutton']))
                     #header("Location: index.php");
                     
                 }
-            /*}
+            }
             else
             header("Location: deletecode.php");
-        */
+        
              
             
            

@@ -1,5 +1,35 @@
+let darkMode = localStorage.getItem('darkMode'); // Standardize key name
+const themeSwitch = document.getElementById('theme-switch');
 
-  document.addEventListener('DOMContentLoaded', function () {
+// Enable dark mode
+const enableDarkMode = () => {
+  document.body.classList.add('dark-mode');
+  localStorage.setItem('darkMode', 'enabled');
+};
+
+// Disable dark mode
+const disableDarkMode = () => {
+  document.body.classList.remove('dark-mode');
+  localStorage.setItem('darkMode', 'disabled');
+};
+
+// Check and apply dark mode on page load
+if (darkMode === 'enabled') {
+  enableDarkMode();
+}
+
+// Toggle dark mode on button click
+themeSwitch.addEventListener('click', () => {
+  darkMode = localStorage.getItem('darkMode'); // Re-check current state
+  if (darkMode !== 'enabled') {
+    enableDarkMode();
+  } else {
+    disableDarkMode();
+  }
+});
+
+
+document.addEventListener('DOMContentLoaded', function () {
     const button = document.getElementById('popupButton');
     const popup = document.getElementById('popupMenu');
 
@@ -15,41 +45,4 @@
       }
     });
   });
-
-let darkmode = localStorage.getItem('darkmode')
-const themeSwitch = document.getElementById('theme-switch')
-
-
-const enableDarkmode = () => {
-  document.body.classList.add('darkmode')
-  localStorage.setItem('darkmode', 'active')
-}
-
-const disableDarkmode = () => {
-  document.body.classList.remove('darkmode')
-  localStorage.setItem('darkmode', null)
-}
-
-if(darkmode === "active") enableDarkmode()
-
-themeSwitch.addEventListener("click", () => {
-  darkmode = localStorage.getItem('darkmode')
-  darkmode !== "active" ? enableDarkmode() : disableDarkmode()
-})
-
-
-// Add the dark mode toggle functionality
-const toggleDarkMode = () => {
-  const body = document.body;
-  if (body.classList.contains('dark-mode')) {
-    body.classList.remove('dark-mode');
-    body.classList.add('light-mode');
-  } else {
-    body.classList.remove('light-mode');
-    body.classList.add('dark-mode');
-  }
-};
-
-// Attach the toggle function to the button
-document.getElementById('darkModeToggle').addEventListener('click', toggleDarkMode);
 

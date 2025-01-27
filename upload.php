@@ -26,7 +26,7 @@
 </a>
         
         
-        <a href="#">ABOUT</a>
+        <a class="abt" href="about.html">ABOUT</a>
         <!-- Button that triggers the pop-up -->
         <button id="popupButton" class="popup-trigger">Profile</button>
         <div class="toggle-switch">
@@ -40,6 +40,7 @@
      <!-- Pop-up container -->
      <div id="popupMenu" class="popup hidden">
         <a href="homepage.php" class="popup-link">Homepage</a>
+        <a href="upload.php" class="popup-link">Upload</a>
         <a href="delete.php" class="popup-link">Delete</a>
        
     </div>

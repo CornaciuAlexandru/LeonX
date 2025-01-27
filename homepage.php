@@ -25,7 +25,7 @@ include("connect.php");
 
 
 </head>
-
+<body>
 
     <header>
         
@@ -43,7 +43,7 @@ include("connect.php");
        }
        ?>
         
-        <a href="#">ABOUT</a>
+        <a class="abt" href="about.html">ABOUT</a>
         <!-- Button that triggers the pop-up -->
         <button id="popupButton" class="popup-trigger">Profile</button>
         <a href="logout.php">Logout</a>
