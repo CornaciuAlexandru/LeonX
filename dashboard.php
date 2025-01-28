@@ -1,3 +1,8 @@
+<?php
+
+include("connect.php");
+
+?>
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -20,10 +25,11 @@
 <body>
     <header>
    
-        <div class="headerbox">
+    <div class="headerbox">
             <a href="homepage.php">
         <img class="logo-img" src="Images/leonxlogo.png" alt="">
 </a>
+
         
         
         
@@ -44,10 +50,46 @@
 
 
 <main>
+<a class="abt" href="about.php">Back</a>
+    <!--aici calculam media rating-urilor -->
+    <?php
+$sql = "SELECT AVG(Rat) as average_rating FROM rating";
+$result = $conn->query($sql);
+
+
+if ($result->num_rows > 0) {
+
+    $row = $result->fetch_assoc();
+    $average_rating = $row['average_rating'];
+} else {
+    $average_rating = "No data found";
+}
+if ($average_rating !== "No data found") {
+    $average_rating = number_format($average_rating, 2); // This formats the number to 2 decimal places
+}
+    ?>
+     
+<!--aici calculam cate inregistrari de obiecte avem in baza de date -->
+    <?php
+$sql = "SELECT COUNT(*) as total_records FROM uploads";
+$result = $conn->query($sql);
+
+// Check if the query returns a result
+if ($result->num_rows > 0) {
+    // Fetch the result
+    $row = $result->fetch_assoc();
+    $total_records = $row['total_records'];
+    
+} else {
+    echo "<p>No records found.</p>";
+}
+    ?>
     <div class="container">
         <div class="ant">
-        <h6>Anunturi active</h6>
-        <p>6</p>
+        <h6>Anunturi active:</h6>
+        <p><?php echo htmlspecialchars($total_records);  ?></p>
+        <h6>Rating mediu:</h6>
+        <p> <?php echo htmlspecialchars($average_rating); ?></p>
         </div>  
         <div class="tabel">
             <h1>Numarul de conturi inregistrate in lunile anului 2024:</h1>
@@ -59,7 +101,18 @@
            
 </main>
 
-
+<div class="box">
+    <div></div>
+    <div></div>
+    <div></div>
+    <div></div>
+    <div></div>
+    <div></div>
+    <div></div>
+    <div></div>
+    <div></div>
+    <div></div>
+  </div>
 
      <!-- De aici porneste footerul-->
      <footer>

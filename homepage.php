@@ -43,10 +43,10 @@ include("connect.php");
        }
        ?>
         
-        <a class="abt" href="about.html">ABOUT</a>
+        <a class="abt" href="about.php">ABOUT</a>
         <!-- Button that triggers the pop-up -->
         <button id="popupButton" class="popup-trigger">Profile</button>
-        <a href="logout.php">Logout</a>
+        <a href="logout.php" class="logoutbtn">Logout</a>
         <div class="toggle-switch">
             <label class="switch-label">
               <input type="checkbox" id="theme-switch" class="checkbox">
@@ -140,7 +140,18 @@ include("connect.php");
     </div>
 </main>
 
-
+<div class="box">
+    <div></div>
+    <div></div>
+    <div></div>
+    <div></div>
+    <div></div>
+    <div></div>
+    <div></div>
+    <div></div>
+    <div></div>
+    <div></div>
+  </div>
 
      <!-- De aici porneste footerul-->
      <footer>

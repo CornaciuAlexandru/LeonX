@@ -1,9 +1,16 @@
+<?php
+session_start();
+include("connect.php");
+
+?>
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>About</title>
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.4.0/css/bootstrap.min.css" integrity="sha384-SI27wrMjH3ZZ89r4o+fGIJtnzkAnFs3E4qz9DIYioCQ5l9Rd/7UAa8DHcaL8jkWt" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/rateYo/2.3.2/jquery.rateyo.min.css">
     <link rel="website icon" type="png" href="Images/leonxlogo.png">
     <link rel="stylesheet" href="about.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -24,8 +31,16 @@
         <img class="logo-img" src="Images/leonxlogo.png" alt="">
 </a>
         
-        
-        <a class="abt" href="about.html">ABOUT</a>
+<?php 
+       if(isset($_SESSION['email'])){
+        $email=$_SESSION['email'];
+        $query=mysqli_query($conn, "SELECT users.* FROM `users` WHERE users.email='$email'");
+        while($row=mysqli_fetch_array($query)){
+            echo "<p class='logtext' >Logged as ",$row['firstName'].' '.$row['lastName']."</p>";
+        }
+       }
+       ?>
+        <a class="abt" href="about.php">ABOUT</a>
         <!-- Button that triggers the pop-up -->
         <button id="popupButton" class="popup-trigger">Profile</button>
         <div class="toggle-switch">
@@ -82,8 +97,44 @@
 
 <div class="rating">
 
+<form action="add_rate.php" method="post">
+
+<div>
+    <h3>LeonX App Rating:</h3>
 
 
+
+
+     <div class="rateyo" id= "rating"
+     data-rateyo-rating="4"
+     data-rateyo-num-stars="5"
+     data-rateyo-score="3">
+     </div>
+
+<span class='result'>0</span>
+<input type="hidden" name="rating">
+
+</div>
+
+<input type="submit" name="add" class="submitabt"   > </div>
+
+</form>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.3.1/jquery.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/rateYo/2.3.2/jquery.rateyo.min.js"></script>
+
+<script>
+
+
+    $(function () {
+        $(".rateyo").rateYo().on("rateyo.change", function (e, data) {
+            var rating = data.rating;
+            $(this).parent().find('.score').text('score :'+ $(this).attr('data-rateyo-score'));
+            $(this).parent().find('.result').text('rating :'+ rating);
+            $(this).parent().find('input[name=rating]').val(rating); //add rating value to input field
+        });
+    });
+
+</script>
 
 </div>
 
@@ -117,7 +168,7 @@
                     <li><a href="homepage.php">Homepage</a></li>
                     <li><a href="upload.php">Upload</a></li>
                     <li><a href="delete.php">Delete</a></li>
-                    <li><a href="dashboard.html">Dashboard</a></li>
+                    <li><a href="dashboard.php">Dashboard</a></li>
                 </ul>
             </div>
             <div class="footer-content">
@@ -127,5 +178,8 @@
 </footer>
 
 <script src="about.js"></script>
+
+
+
 </body>
 </html>

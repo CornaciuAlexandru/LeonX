@@ -1,3 +1,8 @@
+<?php
+session_start();
+include("connect.php");
+
+?>
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -24,9 +29,17 @@
             <a href="homepage.php">
         <img class="logo-img" src="Images/leonxlogo.png" alt="">
 </a>
+<?php 
+       if(isset($_SESSION['email'])){
+        $email=$_SESSION['email'];
+        $query=mysqli_query($conn, "SELECT users.* FROM `users` WHERE users.email='$email'");
+        while($row=mysqli_fetch_array($query)){
+            echo "<p class='logtext' >Logged as ",$row['firstName'].' '.$row['lastName']."</p>";
+        }
+       }
+       ?>
         
-        
-        <a class="abt" href="about.html">ABOUT</a>
+        <a class="abt" href="about.php">ABOUT</a>
         <!-- Button that triggers the pop-up -->
         <button id="popupButton" class="popup-trigger">Profile</button>
         <div class="toggle-switch">
