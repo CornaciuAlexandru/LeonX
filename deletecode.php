@@ -85,14 +85,7 @@ if(isset($_POST['deletebutton']))
                 }
             }
             else
-            header("Location: deletecode.php");
-        
-             
-            
-           
-    
-
-            
+            header("Location: deletecode.php");     
 }
 
 ?>

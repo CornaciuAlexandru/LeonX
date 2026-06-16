@@ -74,14 +74,14 @@ if ($average_rating !== "No data found") {
 $sql = "SELECT COUNT(*) as total_records FROM uploads";
 $result = $conn->query($sql);
 
-// Check if the query returns a result
+
 if ($result->num_rows > 0) {
-    // Fetch the result
+   
     $row = $result->fetch_assoc();
     $total_records = $row['total_records'];
     
 } else {
-    echo "<p>No records found.</p>";
+    echo "<p>Nu au fost gasite inregistrari.</p>";
 }
     ?>
     <div class="container">

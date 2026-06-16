@@ -90,44 +90,7 @@ include("connect.php");
                     </a>
                 </li>
                
-               <!--
-                 <li class="card-item swiper-slide">
-                    <a href="#" class="card-link">
-                        <img src="Images/developer.jpg" alt="Card Image" class="card-image">
-                        <p class="badge developer">Developer</p>
-                        <h2 class="card-title">Lorem ipsum dolor sit explicabo adipisicing elit</h2>
-                        <button class=" card-button material-symbols-rounded">arrow_forward</button>
-                    </a>
-                </li>
-
-
-                <li class="card-item swiper-slide">
-                    <a href="#" class="card-link">
-                        <img src="Images/marketer.jpg" alt="Card Image" class="card-image">
-                        <p class="badge marketer">Marketer</p>
-                        <h2 class="card-title">Lorem ipsum dolor sit explicabo adipisicing elit</h2>
-                        <button class=" card-button material-symbols-rounded">arrow_forward</button>
-                    </a>
-                </li>
-
-                <li class="card-item swiper-slide">
-                    <a href="#" class="card-link">
-                        <img src="Images/gamer.jpg" alt="Card Image" class="card-image">
-                        <p class="badge gamer">Gamer</p>
-                        <h2 class="card-title">Lorem ipsum dolor sit explicabo adipisicing elit</h2>
-                        <button class=" card-button material-symbols-rounded">arrow_forward</button>
-                    </a>
-                </li>
-
-                <li class="card-item swiper-slide">
-                    <a href="#" class="card-link">
-                        <img src="Images/editor.jpg" alt="Card Image" class="card-image">
-                        <p class="badge editor">Editor</p>
-                        <h2 class="card-title">Lorem ipsum dolor sit explicabo adipisicing elit</h2>
-                        <button class=" card-button material-symbols-rounded">arrow_forward</button>
-                    </a>
-                </li>
-          -->
+              
           <?php endforeach; ?>
             </ul>
            
